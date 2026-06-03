@@ -1,0 +1,6 @@
+{
+  "name": "طراحی و پیاده سازی سیستم تشخیص بلادرنگ حالات چهره در وب با استفاده از tensorflow.js و مدل‌های یادگیری عمیق",
+  "description": "Design and implementation of a real-time facial expression recognition system in web using tensorflow.js and deep learning models",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
